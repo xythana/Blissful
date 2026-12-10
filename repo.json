@@ -1,0 +1,13 @@
+[
+  {
+    "Name": "Blissful",
+    "InternalName": "Blissful",
+    "AssemblyVersion": "1.0.1",
+    "Description": "The start of a catch all custom plug in for the Staff at Blissful Brews. Currently has Blissful Bounty with further features coming soon.",
+    "Punchline": "Plug in for staff use at Blissful Brews.",
+    "RepoUrl": "https://github.com/xythana/Blissful",
+    "DownloadLinkInstall": "https://github.com/xythana/Blissful/releases/download/v1.0.1/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/xythana/Blissful/releases/download/v1.0.1/latest.zip",
+    "IsTestingExclusive": false
+  }
+]
