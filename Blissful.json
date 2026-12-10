@@ -1,0 +1,10 @@
+{
+  "Author": "Xythana",
+  "Name": "Blissful Brews",
+  "InternalName": "Blissful",
+  "AssemblyVersion": "1.0.0.0",
+  "Punchline": "A lightweight utility window for Blissful Brews.",
+  "Description": "A custom utility window for Blissful Brews.",
+  "ApplicableVersion": "any",
+  "RepoUrl": ""
+}
