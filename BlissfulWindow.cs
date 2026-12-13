@@ -104,6 +104,7 @@ namespace Blissful
 
             LoadSessionRecordsFromDisk();
             RestoreActiveSessionFromDisk();
+            InitializeRaffleState();
 
             chatGui.ChatMessage += OnChatMessage;
             framework.Update += OnFrameworkUpdate;
@@ -356,6 +357,7 @@ namespace Blissful
                 string senderStr = message.Sender?.TextValue ?? string.Empty;
                 string messageStr = message.Message?.TextValue ?? string.Empty;
                 ProcessChatRollLine(senderStr, messageStr);
+                ProcessRaffleChatRollLine(senderStr, messageStr);
             }
             catch (Exception ex)
             {
@@ -474,6 +476,7 @@ namespace Blissful
                 {
                     DrawHomeTab();
                     DrawBountyTab();
+                    DrawRaffleTab();
                     ImGui.EndTabBar();
                 }
             }
